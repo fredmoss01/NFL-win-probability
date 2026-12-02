@@ -44,7 +44,7 @@ PAT and 2PT start in 2015 because the NFL moved the extra point kick back to the
 ## Repository contents
 
 - `Ny_kod.R` contains all code, from data loading to models, evaluation, heatmaps and tables.
-- `Uppsats_-_Frederik_Nielsen_-_Reviderad_version.docx` is the full thesis (in Swedish, with an English abstract).
+- `Link to thesis on Lund University student papers site: https://lup.lub.lu.se/student-papers/search/publication/9222176 
 
 ## How to run
 
